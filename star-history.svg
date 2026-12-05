@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+<rect width="800" height="320" fill="#ffffff"/>
+<text x="60" y="24" font-size="14" fill="#24292f" font-weight="700">42 stars</text>
+<text x="770" y="24" font-size="11" fill="#8c959f" text-anchor="end">updated 2026-12-05 (UTC+8)</text>
+<line x1="60" y1="280.0" x2="770" y2="280.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="284.0" font-size="11" fill="#57606a" text-anchor="end">0</text>
+<line x1="60" y1="234.3" x2="770" y2="234.3" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="238.3" font-size="11" fill="#57606a" text-anchor="end">8</text>
+<line x1="60" y1="182.9" x2="770" y2="182.9" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="186.9" font-size="11" fill="#57606a" text-anchor="end">17</text>
+<line x1="60" y1="137.1" x2="770" y2="137.1" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="141.1" font-size="11" fill="#57606a" text-anchor="end">25</text>
+<line x1="60" y1="85.7" x2="770" y2="85.7" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="89.7" font-size="11" fill="#57606a" text-anchor="end">34</text>
+<line x1="60" y1="40.0" x2="770" y2="40.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="52" y="44.0" font-size="11" fill="#57606a" text-anchor="end">42</text>
+<text x="60.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-07</text>
+<text x="202.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-08</text>
+<text x="344.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-09</text>
+<text x="486.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-10</text>
+<text x="628.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-11</text>
+<text x="770.0" y="300" font-size="11" fill="#57606a" text-anchor="middle">2026-12</text>
+<path d="M 60,280 L 60.0,274.3 L 61.1,268.6 L 61.2,262.9 L 61.3,257.1 L 65.4,251.4 L 70.6,245.7 L 75.8,240.0 L 75.8,234.3 L 82.8,228.6 L 91.6,222.9 L 119.5,217.1 L 121.6,211.4 L 126.7,205.7 L 133.4,200.0 L 162.1,194.3 L 176.6,188.6 L 186.9,182.9 L 192.4,177.1 L 198.7,171.4 L 211.1,165.7 L 258.4,160.0 L 264.1,154.3 L 269.5,148.6 L 277.6,142.9 L 282.7,137.1 L 305.0,131.4 L 310.0,125.7 L 341.7,120.0 L 384.5,114.3 L 389.3,108.6 L 415.4,102.9 L 432.4,97.1 L 464.0,91.4 L 533.5,85.7 L 541.6,80.0 L 541.8,74.3 L 557.7,68.6 L 578.8,62.9 L 589.7,57.1 L 744.4,51.4 L 749.7,45.7 L 764.7,40.0 L 764.7,280 Z" fill="#dbedff" fill-opacity="0.6"/>
+<path d="M 60.0,274.3 L 61.1,268.6 L 61.2,262.9 L 61.3,257.1 L 65.4,251.4 L 70.6,245.7 L 75.8,240.0 L 75.8,234.3 L 82.8,228.6 L 91.6,222.9 L 119.5,217.1 L 121.6,211.4 L 126.7,205.7 L 133.4,200.0 L 162.1,194.3 L 176.6,188.6 L 186.9,182.9 L 192.4,177.1 L 198.7,171.4 L 211.1,165.7 L 258.4,160.0 L 264.1,154.3 L 269.5,148.6 L 277.6,142.9 L 282.7,137.1 L 305.0,131.4 L 310.0,125.7 L 341.7,120.0 L 384.5,114.3 L 389.3,108.6 L 415.4,102.9 L 432.4,97.1 L 464.0,91.4 L 533.5,85.7 L 541.6,80.0 L 541.8,74.3 L 557.7,68.6 L 578.8,62.9 L 589.7,57.1 L 744.4,51.4 L 749.7,45.7 L 764.7,40.0" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
